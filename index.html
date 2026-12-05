@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="UDINEO business card and contact details." />
+    <meta name="theme-color" content="#17181b" />
+    <link rel="icon" href="./udineo-icon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=4" />
+    <script defer src="./card-details.js?v=2"></script>
+    <script defer src="./card.js?v=4"></script>
+    <title>UDINEO — Business card</title>
+  </head>
+  <body>
+    <main class="business-card">
+      <div class="card-interaction">
+        <button type="button" class="flip-control" id="card-flip" aria-controls="contact-details" aria-expanded="false" hidden>
+          <span class="flip-icon" aria-hidden="true">↻</span>
+          <span class="flip-instruction"><span class="tap-word">Tap</span><span class="click-word">Click</span> the card to see contact info</span>
+          <span class="flip-back-label">Back to logo</span>
+        </button>
+        <div class="cover">
+          <div class="hoarding">
+            <div class="card-rotor" id="card-rotor">
+              <header class="card-face card-front" id="card-front">
+                <h1><img src="./udineo-wordmark.png" width="2496" height="608" alt="UDINEO" fetchpriority="high" /></h1>
+              </header>
+              <section class="card-face contact-details" id="contact-details" aria-label="Contact details" inert>
+                <div class="contact-content">
+                  <h2 id="card-name" hidden></h2>
+                  <p class="role" id="card-role" hidden></p>
+                  <p class="bio" id="card-bio" hidden></p>
+                  <p class="empty-contact" id="empty-contact" hidden>Contact details haven’t been added yet.</p>
+                  <nav class="contact-links" id="card-actions" aria-label="Contact links" hidden>
+                    <a id="link-email" hidden>Email</a>
+                    <a id="link-phone" hidden>Call</a>
+                    <a id="link-linkedin" hidden>LinkedIn</a>
+                    <a id="link-website" hidden>Website</a>
+                  </nav>
+                  <button type="button" class="save-contact" id="save-contact" hidden disabled>Save contact</button>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="homepage-link" id="brand-website" href="https://udineo.com/">udineo.com</a>
+    </main>
+  </body>
+</html>
